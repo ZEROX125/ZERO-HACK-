@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تـعـلـيـم الـهـڪـر - شـࢪوحـات ZERO X</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <div id="matrix-rain"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">HACKER ACADEMY</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#courses" class="nav-link">الدورات</a></li>
+                <li><a href="#tools" class="nav-link">الأدوات</a></li>
+                <li><a href="#profile" class="nav-link">ملفي</a></li>
+            </ul>
+            <div class="nav-stats">
+                <div class="xp-display">
+                    <span class="xp-label">الخبرة:</span>
+                    <span class="xp-value" id="xp-display">0</span>
+                    <span class="xp-max">/ 200</span>
+                </div>
+                <div class="level-display">
+                    <span class="level-label">المستوى:</span>
+                    <span class="level-value" id="level-display">مبتدئ</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="تـعـلـيـم الـهـڪـࢪ">تـعـليم الـهڪـࢪ</h1>
+            <p class="hero-subtitle">شروحات عميقة من الصفر للاحتراف + أدوات Termux + استغلال الثغـࢪات</p>
+            <button class="cta-button" onclick="document.getElementById('courses').scrollIntoView({behavior: 'smooth'})">
+                ابدأ التعلم الآن
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        <div class="hero-animation">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span>root@hacker-academy:~#</span>
+                </div>
+                <div class="terminal-body" id="terminal-text">
+                    <p>$ ./start_learning.sh</p>
+                    <p>Loading educational content...</p>
+                    <p>Initializing hacking skills...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <h2 class="section-title">المجالات التعليمية الشاملة</h2>
+        <div class="courses-grid" id="courses-grid">
+            <!-- سيتم ملؤها بـ JavaScript -->
+        </div>
+    </section>
+
+    <!-- Course Detail Modal -->
+    <div id="course-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCourseModal()">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <p id="modal-description"></p>
+            </div>
+            <div class="modal-body">
+                <div class="lessons-container" id="lessons-container">
+                    <!-- سيتم ملؤها بـ JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lesson Detail Modal -->
+    <div id="lesson-modal" class="modal">
+        <div class="modal-content lesson-modal-content">
+            <span class="close" onclick="closeLessonModal()">&times;</span>
+            <div class="lesson-header">
+                <h2 id="lesson-title"></h2>
+                <div class="lesson-meta">
+                    <span class="xp-badge" id="lesson-xp">+0 XP</span>
+                </div>
+            </div>
+            <div class="lesson-body">
+                <div id="lesson-content" class="lesson-content">
+                    <!-- محتوى الدرس -->
+                </div>
+                <div class="lesson-code-section" id="lesson-code-section">
+                    <!-- أكواد الدرس -->
+                </div>
+                <div class="lesson-tools-section" id="lesson-tools-section">
+                    <!-- أدوات الدرس -->
+                </div>
+            </div>
+            <div class="lesson-footer">
+                <button class="btn-complete" onclick="completeLesson()">
+                    تم الفهم - احصل على XP
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools">
+        <h2 class="section-title">أدوات Termux والاستغلال</h2>
+        <div class="tools-container">
+            <div class="tools-grid" id="tools-grid">
+                <!-- سيتم ملؤها بـ JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Detail Modal -->
+    <div id="tool-modal" class="modal">
+        <div class="modal-content tool-modal-content">
+            <span class="close" onclick="closeToolModal()">&times;</span>
+            <div class="tool-header">
+                <h2 id="tool-title"></h2>
+                <p id="tool-description"></p>
+            </div>
+            <div class="tool-body">
+                <div class="tool-installation" id="tool-installation">
+                    <!-- تثبيت الأداة -->
+                </div>
+                <div class="tool-usage" id="tool-usage">
+                    <!-- كيفية الاستخدام -->
+                </div>
+                <div class="tool-examples" id="tool-examples">
+                    <!-- أمثلة -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile">
+        <h2 class="section-title">ملفي الشخصي</h2>
+        <div class="profile-container">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-avatar">👨‍💻</div>
+                    <h3>المتعلم</h3>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat">
+                        <span class="stat-label">إجمالي الخبرة</span>
+                        <span class="stat-value" id="profile-xp">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">المستوى</span>
+                        <span class="stat-value" id="profile-level">مبتدئ</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">الدروس المكتملة</span>
+                        <span class="stat-value" id="profile-completed">0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="progress-card">
+                <h3>تقدمك التعليمي</h3>
+                <div class="progress-details" id="progress-details">
+                    <!-- سيتم ملؤها بـ JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 أكاديمية الهكر الأخلاقي - جميع الحقوق محفوظة</p>
+        <p>جميع الحقوق محفوظة لدى ZERO X</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
